@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="ba27205e1a374867afedfa928a4caf6e" Name="Diagram1">
+        <EntityTypeShape EntityType="Model.Category" Width="1.5" PointX="0.75" PointY="3.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.Dealer" Width="1.5" PointX="0.75" PointY="6.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.Order" Width="1.5" PointX="3" PointY="11.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.OrderProduct" Width="1.5" PointX="5.25" PointY="3.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.PickUpPoint" Width="1.5" PointX="0.75" PointY="9.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.Producer" Width="1.5" PointX="0.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.Product" Width="1.5" PointX="3" PointY="2.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.Role" Width="1.5" PointX="1.5" PointY="17.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.Status" Width="1.5" PointX="0.75" PointY="11.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.User" Width="1.5" PointX="0.75" PointY="14" IsExpanded="true" />
+        <AssociationConnector Association="Model.FK_Product_Category" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_Product_Dealer" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_Order_PickUpPoint" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_Order_Status" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_Order_User" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_OrderProduct_Order" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_OrderProduct_Product" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_Product_Producer" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK__User__roleId__5FB337D6" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
